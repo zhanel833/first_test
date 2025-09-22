@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "509853288026",
+    "project_id": "mypushapp-303a4",
+    "storage_bucket": "mypushapp-303a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509853288026:android:26a605d80d0b525cb9fa63",
+        "android_client_info": {
+          "package_name": "com.example.first_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxlcK6yQ0Hm4eTDpyA2KqjMGn3qmsjJBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
